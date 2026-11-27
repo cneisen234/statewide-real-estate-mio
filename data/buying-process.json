@@ -1,0 +1,69 @@
+{
+  "_source": "statewidemio.com/buyers.htm, copied word for word (2026-11-26). Only the leading dashes and outline letters were dropped.",
+  "title": "The Buying Process",
+  "steps": [
+    {
+      "title": "Provide your agent with information about property you are looking for."
+    },
+    {
+      "title": "Purchase Agreement",
+      "points": [
+        "Your agent will show and explain the purchase agreement with you.",
+        "Making an offer to purchase."
+      ],
+      "subpoints": [
+        "Consideration - Earnest Money - will be required from the buyer on all offers.",
+        "Buyer may make an offer to purchase a listed parcel of real estate for a reasonable amount."
+      ],
+      "after": ["Your agent will communicate the written offer to the Seller."]
+    },
+    {
+      "title": "Contingencies",
+      "points": [
+        "A buyer may make an offer that is contingent on various factors that must occur before they will purchase, such as the ability to obtain financing or subject to their spouse approval or sale of their home, etc. Contingencies must have a time factor disclosed for their removal."
+      ],
+      "note": "For Sale by Owner - If you spot a For Sale by Owner sign or ad, let your agent know and they can usually arrange a showing of the property with the owner."
+    },
+    {
+      "title": "Counter Offer",
+      "points": ["Should a buyer offer less than the listed price the seller has three basic options:"],
+      "options": ["Accept the offer", "Counter the offer", "Decline the offer"],
+      "after": [
+        "If a counter offer is made, the buyer then has the same three options as outlined above. Your agent is trained to help you through this process."
+      ]
+    },
+    {
+      "title": "Your buying decision",
+      "points": [
+        "When deciding on a property, you should be confident that you can purchase it. This means your financing should be in place."
+      ]
+    },
+    {
+      "title": "Financing",
+      "callout": "Contrary to popular beliefs - Lenders want to make mortgage loans!",
+      "points": [
+        "There are numerous ways lenders have to help buyers obtain loans.",
+        "Most lenders today sell loans to big investors all over the country and this is called \"The Secondary Mortgage Market\". This allows small and large local banks access to almost unlimited amounts of money for loans that they would not have available if they were lending just their own funds.",
+        "In addition to Conventional Financing, some owners offer to sell their properties on a Land Contract. This method puts the owner in the position of the bank and the payments are made directly to the owner."
+      ]
+    },
+    {
+      "title": "Closing",
+      "points": [
+        "There are expenses relating to the closing of a Real Estate transaction, the seller generally pays some of these and the buyer generally pays some of these."
+      ],
+      "costs": {
+        "Buyer": [
+          "Mortgage Title Insurance Expense",
+          "Credit Report Fee",
+          "Tax Pro Ration",
+          "Appraisal",
+          "Recording Fees",
+          "Survey",
+          "Mortgage Report"
+        ],
+        "Seller": ["Title Insurance", "Documentary Stamps (Transfer Tax)", "UnPaid Taxes", "Commission", "Tax ProRation"]
+      }
+    }
+  ]
+}
